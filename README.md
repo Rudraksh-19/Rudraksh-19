@@ -20,25 +20,6 @@
 
 ## 🎓 About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Rudraksha Bhumkar"
-        self.role = "Software Developer"
-        self.education = {
-            "BCA": "DSM College, Parbhani ✅",
-            "MCA": "IMCC College, Pune 📚 (in progress)",
-        }
-        self.loves = ["Solving problems", "Building things that work"]
-        self.mindset = "Constantly exploring new tech & best practices 🌱"
-
-    def fun_fact(self):
-        return "Every bug is just an undocumented feature waiting to be fixed ⚡"
-
-me = Developer()
-print(me.fun_fact())
-```
-
 - 🏫 Completed **BCA** from **DSM College, Parbhani**
 - 📚 Currently pursuing **MCA** at **IMCC College, Pune**
 - 💡 Love solving problems and building things that work
@@ -90,33 +71,6 @@ print(me.fun_fact())
   <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" alt="snake animation" />
 </div>
 
-<!--
-  To enable the snake: create .github/workflows/snake.yml in this repo:
-
-  name: Generate Snake
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-  permissions:
-    contents: write
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - uses: Platane/snk/svg-only@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: dist/github-snake-dark.svg?palette=github-dark
-        - uses: crazy-max/ghaction-github-pages@v3
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
----
 
 ## 🚀 Currently
 
