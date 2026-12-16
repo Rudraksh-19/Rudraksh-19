@@ -32,16 +32,6 @@
 
 ---
 
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Rudraksh-19/Rudraksh-19/output/github-snake-dark.svg" alt="snake animation" />
-</div>
-
-
 ## 🚀 Currently
 
 | 🔭 Working on | 🌱 Learning | 🤝 Open to |
